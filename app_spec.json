@@ -1,0 +1,1 @@
+{"name": "12-we-need-to-create-a-personal-p-firebase-173757", "spec": {"port": 8000, "containers": [{"image": "", "name": "12-we-need-to-create-a-personal-p-firebase-173757", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
